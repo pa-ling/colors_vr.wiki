@@ -1,3 +1,5 @@
+Präsentation am 15.05.2018
+
 * Virtual Reality mit HTC Vive (_Technologie_)
 * in Richtung Escape Room / Rätselspiel
 * Singleplayer
