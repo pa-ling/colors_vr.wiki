@@ -1,4 +1,4 @@
-Präsentation am 15.05.2018
+Präsentation am 15.05.18
 
 * Virtual Reality mit HTC Vive (_Technologie_)
 * in Richtung Escape Room / Rätselspiel
