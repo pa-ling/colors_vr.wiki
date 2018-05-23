@@ -1,1 +1,1 @@
-Präsentation am xx.xx.xxxx
+Präsentation am xx.xx.xx
