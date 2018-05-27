@@ -35,9 +35,11 @@ _alternative Ausgangsituation:_
 * Zahl erkennen (Tutorial für die Einfärbe-Mechanik)
   * Spieler deckt dreidimensionale Zahl mit Farbklecksen auf und muss diese Einfärben
 * Teleportation über Schlucht (Tutorial für Teleportations-Mechanik)?
+* kleines Labyrinth am Boden mit Druckplatte am Ende, reagiert nur auf Begleiter (Tutorial für grüne Farbe/Begleiterbewegung)
 * vorhandenes Bild mit Farben nachfärben (Farben sind mischbar um neue Farben zu erhalten)
 * Farbe als Leitung: 2 Punkte müssen mit Farbe verbunden werden
 * Farbenpuzzle: 2D-Quadrat mit abgegrenzten einfärbbaren geometrischen Formen, keine zwei aneinanderliegende Formen dürfen gleiche Farbe haben (siehe u.a. http://de.layton.wikia.com/wiki/Farbenfrage)
+
 
 ### Weitere Anmerkungen
 * Startpunkt wird mit einem Farbklecks markiert, als Orientierung für den Nutzer
