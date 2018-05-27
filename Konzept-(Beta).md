@@ -17,6 +17,7 @@ offizieller Titel: Konzept-Beta und Paper-/Physical Prototype
   * _optional_ beliebige Farbe verhält sich wie Flüssigkeit, kann z.B. in Eimer gefüllt werden.
 
 _alternative Ausgangsituation:_
+
 1.)
 * _Spieler befindet sich in einem Traum_
 * _Er findet die Farbkugel-Waffe und ein Buch auf dem Boden, über welches ihm sein Traum "erzählt" wird._
