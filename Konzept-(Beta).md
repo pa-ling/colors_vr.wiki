@@ -10,7 +10,7 @@ offizieller Titel: Konzept-Beta und Paper-/Physical Prototype
 * Der Geist des Spielers wird durch ein Gerät ("Geistkugel") an die physische Welt gebunden. Er kann sich nicht weiter als 2 m von dieser entfernen.
 * Des Weiteren hat der Spieler einen Begleiter, welcher das Tutorial führt und Tipps in späteren Rätsel gibt. Diese werden per Sprache dem Nuter vermittelt (s. [http://www.fromtexttospeech.com/](http://www.fromtexttospeech.com/))
 * Über zwei Pistolen (den Controllern) kann der Spieler mit der Welt interagieren. Diese schießen große Farbkugeln, welche die Welt mit Farbklecksen einfärben.
-  * **schwarz** hat keine weiteren Fähigkeiten.
+  * **schwarz** hat keine weiteren Fähigkeiten. Färbt großen Bereich ein (größer als PhysicsOrb). 
   * **blau** ist nur erfolgreich auf den Boden anwendbar. Beim Aufschlag teleportiert sich der Spieler und die "Geistkugel" an Aufschlagsort. Während des Flugs kann keine weitere Kugel abgefeuert werden. 
   * **rot** Fliegt schneller als die schwarze Kugel und löst Physics aus (TODO: Ist der Unterschied groß genug zu schwarz? Sollten wir die schwarze Kugel vielleicht lieber durch diese ersetzen?)
   * **grün** Der Begleiter bewegt sich an diese Stelle.
