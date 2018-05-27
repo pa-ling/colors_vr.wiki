@@ -40,6 +40,12 @@ _alternative Ausgangsituation:_
 * Farbe als Leitung: 2 Punkte müssen mit Farbe verbunden werden
 * Farbenpuzzle: 2D-Quadrat mit abgegrenzten einfärbbaren geometrischen Formen, keine zwei aneinanderliegende Formen dürfen gleiche Farbe haben (siehe u.a. http://de.layton.wikia.com/wiki/Farbenfrage)
 
+### verschachtelte Rätsel
+* _Lichter an Ausgangstür müssen aktiviert werden, Symbole verdeutlichen verbundene Rätsel_
+* Druckplatte für Begleiter -> aktiviert Farbenpuzzle -> aktiviert Generator -> mit Farbe und Ausgangstür verbinden
+* Rechenrätsel über Wände verteilen -> manche Bereiche mit Platte verdecken -> Platte mit PhysicsOrb entfernen -> Ergebnis der Rechnung eingeben...
+* Labyrinth für Begleiter -> manche Passagen mit PhysicsOrb verschieben/Begleiter auf Erhöhung heben -> Ende: Begleiter auf Knopf
+
 
 ### Weitere Anmerkungen
 * Startpunkt wird mit einem Farbklecks markiert, als Orientierung für den Nutzer
