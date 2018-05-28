@@ -39,6 +39,16 @@ _alternative Ausgangsituation:_
 * vorhandenes Bild mit Farben nachfärben (Farben sind mischbar um neue Farben zu erhalten)
 * Farbe als Leitung: 2 Punkte müssen mit Farbe verbunden werden
 * Farbenpuzzle: 2D-Quadrat mit abgegrenzten einfärbbaren geometrischen Formen, keine zwei aneinanderliegende Formen dürfen gleiche Farbe haben (siehe u.a. http://de.layton.wikia.com/wiki/Farbenfrage)
+* Zahlen in Würfeln erkennen
+  * 3 Würfel bestehend aus 3x3x3 Würfeln (einige der Teilwürfel fehlen)
+  * aus bestimmter Perspektive ergibt ein Würfel die Form einer Zahl
+  * Zahlen müssen eingegeben werden
+  * über Hinweise am Boden könnte der Nutzer Hilfe erhalten z.B. Pfeil der auf die richtige Seite zeigt
+* Bewegende Ziele abschießen
+  * jeder verfehlte Schuss deckt mehr auf
+* Melodie nachspielen durch schießen auf Ziele
+  * Jedes Ziel gibt einen Ton ab
+
 
 ### verschachtelte Rätsel
 _Lichter an Ausgangstür müssen aktiviert werden, Symbole verdeutlichen verbundene Rätsel_
@@ -51,3 +61,4 @@ _Lichter an Ausgangstür müssen aktiviert werden, Symbole verdeutlichen verbund
 * Startpunkt wird mit einem Farbklecks markiert, als Orientierung für den Nutzer
 * Abgeschlossene Areale können nicht erneut betreten werden
 * Spieler hat keine großen Interaktionsmöglichkeiten mit Händen (z.B. keine Gegenstände anfassen/tragen)
+* Wie verhindern wir, dass der Spieler einfach wahllos rumschießt oder wie schränken wir das zumindest etwas ein?
