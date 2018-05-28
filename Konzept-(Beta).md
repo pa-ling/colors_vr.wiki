@@ -48,6 +48,7 @@ _alternative Ausgangsituation:_
   * jeder verfehlte Schuss deckt mehr auf
 * Melodie nachspielen durch schießen auf Ziele
   * Jedes Ziel gibt einen Ton ab
+* Jumping Puzzle mit Teleportkugel
 
 
 ### verschachtelte Rätsel
