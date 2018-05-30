@@ -67,3 +67,20 @@ _Lichter an Ausgangstür müssen aktiviert werden, Symbole verdeutlichen verbund
 * Abgeschlossene Areale können nicht erneut betreten werden
 * Spieler hat keine großen Interaktionsmöglichkeiten mit Händen (z.B. keine Gegenstände anfassen/tragen)
 * Wie verhindern wir, dass der Spieler einfach wahllos rumschießt oder wie schränken wir das zumindest etwas ein?
+
+
+## Kommentar vom Dozenten
+
+Fragen:
+-	Story erweitern: wieso kann Benutzer Farbkugeln in Geisterwelt schießen/werfen?
+
+Anmerkungen:
+-       Audio in VR gut für Story/Tipps
+-       Begleiter evtl. überflüssig bzw. nicht sofort mit Spieler starten lassen, Spieler erst selbst erforschen lassen und nur helfen, wenn z.B. lange nicht bewegt
+-       evtl. doch "natürliches" Greifen einbauen -> Stärke von VR
+-       evtl. Teleportation an Wände mit Raumdrehung einbauen, ausprobieren
+
+Next Steps:
+-	3 unterschiedliche Rätsel umsetzen
+-	Tutorials für Kugeln konzipieren + evtl. umsetzen (mit 1-2 Texten)
+-	Testen... -> vorher konkrete Fragen vorbereiten, was man herausfinden will (z.B. Wie fühlt sich Person? Ist weißer Raum zu verwirrend, braucht es Anhaltspunkte, wie groß sollten Kleckse/Räume sein)
