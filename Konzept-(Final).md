@@ -6,6 +6,8 @@ Done:
 * Teleport-Puzzle
 * Color-Puzzle
 * Cube-Puzzle
+* neue Splat-Mechanik
+* Begleitersteuerung
 
 Fragen für Tester:
 * Spielen? Ja, Nein, wie viel? Genre?
@@ -34,3 +36,12 @@ Tutorial:
   * Begleiter muss auf eine Fläche gesteuert werden, damit sich die Tür öffnet.
 Anmerkung: Die drei Tutorials müssen nicht zwingend hintereinander erfolgen
 
+Next Steps:
+* neue Splat-Mechanik
+  * Collision Detection für mehrere Objekte
+  * Bei Start zusätzliche vertices in alle Objekte einfügen (in Paintable-Skript) --> Mesh-Aufbau anschauen oder Möglichkeiten leicht zusätzliche vertices außerhalb von Unity zu erstellen
+* Shooting-Puzzle
+* Tutorials
+* Eingabe für Zahlen
+  * z.B. am Controller statt des Farbfeldes
+  * oder etwas größer an der Wand und auf entsprechende Zahlen schießen
