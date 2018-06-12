@@ -12,13 +12,12 @@ Done:
 Fragen für Tester:
 * Spielen? Ja, Nein, wie viel? Genre?
 * VR? Ja, Nein?
+* Anfällig für Motion Sickness/Seekrankheit
 * Bitte laut denken
-
 * Gefühl in der Welt, beschreibe deine Emotionen
 * Was war gut/schlecht?
 * angemessener Schwierigkeitsgrad.
 * Wann wären Hilfestellungen angebracht gewesen?
-
 * Zeit messen (Betreten des bis Lösung des Rätsels)
 
 Tutorial:
