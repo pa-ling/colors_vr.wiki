@@ -41,3 +41,4 @@ Sonstiges:
 ### Next Steps:
 * Shooting-Puzzle
 * Spiellevelaufbau basierend auf Portal umsetzen
+* Neues Begleiter-Model
