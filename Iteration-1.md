@@ -20,7 +20,7 @@ Wie haben Sie sich in der Welt gefühlt?
 * Erst verloren, färben hat es fassbar gemacht. Escape Room.
 
 Was war gut?
-* Verschiedene orbtypen (nach kurzer Testphase selbsterklärend, eigene Strategie mit Eigenschaften der Typen (rot für erste Streuung/entfernte Ziele, schwarz zum allgemeinen Einfärben/Abschätzen für TeleportOrb)
+* Verschiedene orbtypen -> nach kurzer Testphase selbsterklärend, eigene Strategie mit Eigenschaften der Typen (rot für erste Streuung/entfernte Ziele, schwarz zum allgemeinen Einfärben/Abschätzen für TeleportOrb)
 * Spritzer sagen auch etwas über die Welt aus (besser an Kanten als überstehende Kleckse)
 * super Konzept, guter Prototyp
 
