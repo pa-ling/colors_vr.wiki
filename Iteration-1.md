@@ -48,7 +48,7 @@ Sonstiges:
 * gefühlte Zeit: halbe Stunde
 
 Raum 1 (Farbrätsel):
-Zeit: 13:03 Minuten
+Zeit: 6:03 Minuten
 * erst nicht verstanden, versucht alles einfarbig zu markieren -> ohne Tipp dann verstanden, Schwierigkeiten beim Einfärben der Bereiche
 
 Raum 2 (Teleporträtsel):
