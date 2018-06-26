@@ -3,6 +3,8 @@ Präsentation am 26.06.16
 offizieller Titel: Iteration I und Ergebnisse User Tests
 
 ### Done:
+* Describe your game to an asshole
+  * Kläcks ist VR-Erkundungs- und Rätselspiel, wo Sie mit Hilfe von Farben die Welt erforschen. Sie sind eine Testperson in einem Versuchslabor.
 * Vereinfachung des Farbrätsels
 * Keypad dem Zahlenrätsel hinzugefügt
 * Soundeffekte eingefügt
@@ -45,8 +47,6 @@ Sonstiges:
 * vieles selbsterklärend gewesen (Ziel: Tür, Türöffnungssound wenn Rätsel gelöst)
 * gefühlte Zeit: halbe Stunde
 
-
-
 Raum 1 (Farbrätsel):
 Zeit: 13:03 Minuten
 * erst nicht verstanden, versucht alles einfarbig zu markieren -> ohne Tipp dann verstanden, Schwierigkeiten beim Einfärben der Bereiche
@@ -63,8 +63,6 @@ Zeit: 6:07 Minuten
 * Zahlentafel hat verdeutlicht, dass Code gesucht wird, wurde aber nicht sofort ausprobiert
 * Zahlen wurden sofort erkannt, auch mit überstehenden Klecksen
 * Schluss: erst Zahl falsch eingegeben ("verklickt"), Errorsound sofort verstanden
-
-
 
 ### Next Steps:
 * Shooting-Puzzle
