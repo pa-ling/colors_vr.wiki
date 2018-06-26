@@ -10,7 +10,7 @@ offizieller Titel: Iteration I und Ergebnisse User Tests
 * Soundeffekte eingefügt
 * Optisches Feedback für die Farbkugeln
 * Bugfixes
-  * Teleportorbs funktioniert jetzt nur als Farbe beim Color Puzzle
+  * Teleportorbs funktioniert jetzt nur als Farbe beim Farbrätsel
   * Orbs hinterlassen keine Kleckse hinter dem Rätsel
   * einige Lücken beim Jumping Puzzle wurden geschlossen
 * Ausmustern der Vertex-Splashes
