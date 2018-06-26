@@ -4,7 +4,7 @@ offizieller Titel: Iteration I und Ergebnisse User Tests
 
 ### Done:
 * Describe your game to an asshole
-  * Kläcks ist VR-Erkundungs- und Rätselspiel, wo Sie mit Hilfe von Farben die Welt erforschen. Sie sind eine Testperson in einem Versuchslabor.
+  * Kläcks ist ein VR-Erkundungs- und Rätselspiel, wo Sie mit Hilfe von Farben die Welt erforschen. Sie sind eine Testperson in einem Versuchslabor.
 * Vereinfachung des Farbrätsels
 * Keypad dem Zahlenrätsel hinzugefügt
 * Soundeffekte eingefügt
