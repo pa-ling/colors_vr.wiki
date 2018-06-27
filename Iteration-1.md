@@ -64,7 +64,23 @@ Zeit: 6:07 Minuten
 * Zahlen wurden sofort erkannt, auch mit überstehenden Klecksen
 * Schluss: erst Zahl falsch eingegeben ("verklickt"), Errorsound sofort verstanden
 
+
+## Kommentar vom Dozenten
+
+
+Anmerkungen:
+* "Describe your game to an asshole" weiter ausführen (Kontext, Beispiel): Vorlage Splatoon/Portal, "Jump'n'Run erkunden ohne die Plattformen zu sehen"
+  * 1 für Publisher
+  * 1 für Gamer
+* Farbrätsel noch kleiner gestalten (Tutorial: evtl. erst ein Feld, pro Raum immer größer werden lassen)
+* Sound für Teleportation
+* evtl. verschiedene Sounds für verschiedene Orbs
+* Kleckse + Sounds auch für nicht funktionierende Orbs beim Keypad
+* 2 weitere Usertests (für nächste Präsentation Folien aufbereiten + evtl. Statistik)
+  * mehr Emotionen erfragen
+* FadeOut in Wand verbessern (Fokusverlust, Sterben)
+
 ### Next Steps:
 * Shooting-Puzzle
-* Spiellevelaufbau basierend auf Portal umsetzen
+* Spiellevelaufbau basierend auf Portal umsetzen (7 Level)
 * Neues Begleiter-Model
