@@ -29,13 +29,16 @@ Wie haben Sie sich in der Welt gefühlt?
 
 Was war gut?
 * Texte des Begleiters (lustig)
-* das Schießen der Orbs 
+* das Schießen der Orbs ("Rumballern")
 
 War war schlecht?
 * bei Texten vom Begleiter und schneller Teleportation weg vom Begleiter: Stimme des Begleiters zu leise
+* Teleporter-Orb gegen Decke schießen prallt ab
+* Probleme beim Auswählen der Farbe am Controller
 
 War der Schwierigkeitsgrad angemessen?
 * hat Abkürzungen im Teleportpuzzle gefunden
+* Würfelrätsel: Hinweis, das für dass Hinweise im Raum existieren
 
 Wann wären Hilfestellungen angebracht gewesen?
 * Colorpuzzle -> nicht erkannt warum Farben wieder verschwinden (evtl. auch, dass 3 Farben zur Verfügung stehen)
@@ -47,8 +50,9 @@ Sonstiges:
 * größere schwarze Kleckse (hat aber selten beide Controller gleichzeitig benutzt)
 * "macht Bock rumzuballern", "Ich habs raus" -> Skill (Benutzung der Controller, Einfärben, Teleportieren) erhöht sich mit der Zeit
 * mehr Interaktion mit dem Begleiter (z.B. Texte beim Abschießen)
-  *  wenn Begleiter in Camera und Abschuss -> Bewegung des Begleiters zur Seite
+  *  wenn Begleiter in Kamera und Abschuss -> Bewegung des Begleiters zur Seite
 
 Next Steps:
 * auf Feedback von heute eingehen
 * ggf. Bugs fixen
+* Präsentation vorbereiten
