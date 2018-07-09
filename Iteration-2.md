@@ -38,7 +38,7 @@ War war schlecht?
 
 War der Schwierigkeitsgrad angemessen?
 * hat Abkürzungen im Teleportpuzzle gefunden
-* Würfelrätsel: Hinweis, das für dass Hinweise im Raum existieren
+* Würfelrätsel: Hinweis, das für das Rätsel Hinweise im Raum existieren
 
 Wann wären Hilfestellungen angebracht gewesen?
 * Colorpuzzle -> nicht erkannt warum Farben wieder verschwinden (evtl. auch, dass 3 Farben zur Verfügung stehen)
