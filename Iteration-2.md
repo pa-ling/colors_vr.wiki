@@ -21,6 +21,34 @@ Stellen Sie sich vor Sie müssen ein Jump 'n' Run Level absolvieren ohne dass Si
 * Neues Begleiter-Model eingefügt
 * Tutorial mit Sprachausgabe
 
+### Ergebnisse des Usertests (09.07.):
+
+Wie haben Sie sich in der Welt gefühlt?
+* erst orientierungslos (aber positiv, gespannt was noch kommt), nach kurzer Zeit (mit dem ersten Orb und der Möglichkeit zum Einfärben) nicht mehr
+* kurze Frustration wenn beim Teleportpuzzle runtergefallen, aber schnell wieder oben wegen noch vorhandener Kleckse und erkannt, dass das Runterfallen eigene Schuld war --> Hilfestellung, dass schwarze Kugel so reagiert wie TeleportOrb, wäre gut
+
+Was war gut?
+* Texte des Begleiters (lustig)
+* das Schießen der Orbs 
+
+War war schlecht?
+* bei Texten vom Begleiter und schneller Teleportation weg vom Begleiter: Stimme des Begleiters zu leise
+
+War der Schwierigkeitsgrad angemessen?
+* hat Abkürzungen im Teleportpuzzle gefunden
+
+Wann wären Hilfestellungen angebracht gewesen?
+* Colorpuzzle -> nicht erkannt warum Farben wieder verschwinden (evtl. auch, dass 3 Farben zur Verfügung stehen)
+* Cubepuzzle -> am Anfang evtl. "Hinweise zum Code sind im Raum versteckt"
+
+Sonstiges:
+* Vergleich zu Portal
+* Triggerzone der Türen vergößern (zumindest bei Raum 3)
+* größere schwarze Kleckse (hat aber selten beide Controller gleichzeitig benutzt)
+* "macht Bock rumzuballern", "Ich habs raus" -> Skill (Benutzung der Controller, Einfärben, Teleportieren) erhöht sich mit der Zeit
+* mehr Interaktion mit dem Begleiter (z.B. Texte beim Abschießen)
+  *  wenn Begleiter in Camera und Abschuss -> Bewegung des Begleiters zur Seite
+
 Next Steps:
 * auf Feedback von heute eingehen
 * ggf. Bugs fixen
