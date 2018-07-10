@@ -13,13 +13,16 @@ Kläcks ist ein VR-Erkundungs- und Rätselspiel, wo Sie durch Verschießen von F
 Sie sind eine Person in einer Testkammer a la Portal und müssen die überwachende KI zufriedenstellen/entkommen.
 Stellen Sie sich vor Sie müssen ein Jump 'n' Run Level absolvieren ohne dass Sie die Hindernissen sehen.
 
+* Begleiter-Überarbeitung:
+  * Neues Model eingefügt
+  * Sprachausgabe
+  * keine Steuerung durch Nutzer mehr
 * Farbrätsel ist kleiner und wir erst später gesehen
 * Sound für Teleportation eingefügt
 * Orbs prallen jetzt von Oberflächen, bei denen sie keine Kleckse hinterlassen sollen ab
 * einfaches Shooting-Puzzle
 * 8 Räume/Level erstellt
-* Neues Begleiter-Model eingefügt
-* Tutorial mit Sprachausgabe
+* Tutorial
 
 ### Ergebnisse des Usertests (09.07.):
 
