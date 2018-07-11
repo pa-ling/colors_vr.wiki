@@ -55,7 +55,27 @@ Sonstiges:
 * mehr Interaktion mit dem Begleiter (z.B. Texte beim Abschießen)
   *  wenn Begleiter in Kamera und Abschuss -> Bewegung des Begleiters zur Seite
 
+
+## Kommentar vom Dozenten
+
+Fragen:
+* Dauerfeuer?
+* sind beide Controller nötig?
+
+Anmerkungen:
+* "Describe your game to an asshole" -> bei Publisher ausführen, womit Geld verdient werden kann/wieso werden alle es spielen wollen (Key-Mechanik präziser beschreiben, wie grenz es sich von anderen VR-Spielen ab -> z.B. "echtes Erkunden in VR", "erstes Jump'n'Run in VR ohne Motion Sickness" -> kein Jump'n'Run, eher Puzzle Platformer
+  * Beispiel reißerischer/interessanter beschreiben
+* Spiel sollte auch ohne Sound funktionieren (welche Möglichkeiten gibt es)
+* wenn Teleport zu nah an Wand, dann Klecks und Position weiter weg setzen
+* Begleiter/erste Orbs am Anfang näher, evtl. Umkreisen des Spielers -> dann Entfernung zum Spieler, Aufforderung zur Bewegung in VR
+
 Next Steps:
-* auf Feedback von heute eingehen
 * ggf. Bugs fixen
+  * Aufnahme neuer Orbs sollte nur an dem aufnehmenden Controller gezeigt werden
 * Präsentation vorbereiten
+* evtl. neue Splat-Mechanik
+* mehr KI-Interaktionen (sarkastisch)
+  * Idle-Sprüche
+  * Hilfen für Zahlen-/Farbrätsel (aber nicht zu plump)
+* Teleportationspuzzle #2 aufteilen/kleiner gestalten
+* kleineres Farbrätsel & früher im Spiel
