@@ -8,7 +8,7 @@ offizieller Titel: Konzept-Beta und Paper-/Physical Prototype
 * Der "Geist" des Spielers wurde in die Testkammer transferiert
 * In Geistform ist die Sicht des Nutzers eingeschränkt. Er kann keine Formen wahrnehmen.
 * Der Geist des Spielers wird durch ein Gerät ("Geistkugel") an die physische Welt gebunden. Er kann sich nicht weiter als 2 m von dieser entfernen.
-* Des Weiteren hat der Spieler einen Begleiter, welcher das Tutorial führt und Tipps in späteren Rätsel gibt. Diese werden per Sprache dem Nuter vermittelt (s. [http://www.fromtexttospeech.com/](http://www.fromtexttospeech.com/))
+* Des Weiteren hat der Spieler einen Begleiter, welcher das Tutorial führt und Tipps in späteren Rätsel gibt. Diese werden per Sprache dem Nutzer vermittelt (s. [http://www.fromtexttospeech.com/](http://www.fromtexttospeech.com/))
 * Über zwei Pistolen (den Controllern) kann der Spieler mit der Welt interagieren. Diese schießen große Farbkugeln, welche die Welt mit Farbklecksen einfärben.
   * **schwarz** hat keine weiteren Fähigkeiten. Färbt großen Bereich ein (größer als PhysicsOrb).
   * **blau** ist nur erfolgreich auf den Boden anwendbar. Beim Aufschlag teleportiert sich der Spieler und die "Geistkugel" an Aufschlagsort. Während des Flugs kann keine weitere Kugel abgefeuert werden. 
