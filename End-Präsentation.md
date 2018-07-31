@@ -1,3 +1,12 @@
+Done:
+* neue Splat-Mechanik
+* mehr KI-Interaktionen (sarkastisch)
+  * Idle-Sprüche
+  * Hilfen für Zahlen-/Farbrätsel (aber nicht zu plump)
+* Teleportationspuzzle #2 kleiner gestaltet
+* kleineres Farbrätsel & früher im Spiel
+
+Präsentation:
 * Vorstellen des Konzeptes
 * Erläuterung Design und Prozess
 * Erkenntnisse?
